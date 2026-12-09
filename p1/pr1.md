@@ -41,7 +41,7 @@ Obtenemos los límites de **pico** de los dispositivos de clase 2 de la norma UN
 
 Poner la siguiente línea en la expresión de la FFT de salida del circuito simulado:
 
-$I(V1)*50*1e6*sqrt(2)$
+$$I(V1)\cdot 50\cdot 1e6 \cdot sqrt(2)$$
 
 ![Frecuencia emisiones](./imgs/expression_editor.png)
 
